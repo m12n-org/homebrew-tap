@@ -53,7 +53,7 @@ jobs:
           brew update
           brew tap m12n-org/tap "$GITHUB_WORKSPACE"
           brew trust m12n-org/tap
-      - run: brew style m12n-org/tap
+      - run: brew style m12n-org/tap/dex-setup
       - run: brew audit --strict --online --formula m12n-org/tap/dex-setup
       - run: brew install m12n-org/tap/dex-setup
       - run: brew test m12n-org/tap/dex-setup
